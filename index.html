@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Legal &amp; Support — BourbonApp</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    padding: 36px 20px 64px;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+    color: #F6EFE6;
+    line-height: 1.65;
+    background:
+      radial-gradient(760px circle at 15% 8%, rgba(217, 134, 43, 0.20), transparent 58%),
+      radial-gradient(560px circle at 85% 90%, rgba(146, 74, 24, 0.18), transparent 55%),
+      linear-gradient(160deg, #120B07 0%, #1C120C 52%, #241710 100%);
+  }
+  .wrap { max-width: 820px; margin: 0 auto; }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 14px; flex-wrap: wrap; margin-bottom: 28px;
+  }
+  .brand {
+    display: inline-flex; align-items: center; gap: 10px;
+    text-decoration: none; padding: 8px 15px; border-radius: 999px;
+    background: rgba(217, 134, 43, 0.16);
+    border: 1px solid rgba(236, 179, 101, 0.34);
+    font-size: 13px; font-weight: 800; letter-spacing: 0.06em;
+    text-transform: uppercase; color: #F9DFB5;
+  }
+  .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: #E89B3C; box-shadow: 0 0 10px #E89B3C;
+  }
+  .links { display: flex; gap: 16px; flex-wrap: wrap; font-size: 14px; }
+  .links a {
+    color: #D7C6B3; text-decoration: none; font-weight: 600;
+    padding: 4px 2px; border-bottom: 2px solid transparent;
+  }
+  .links a:hover, .links a.active {
+    color: #F9DFB5; border-bottom-color: #E89B3C;
+  }
+  .card {
+    padding: 34px; border-radius: 22px; margin-bottom: 20px;
+    background: rgba(255, 245, 232, 0.045);
+    border: 1px solid rgba(236, 179, 101, 0.16);
+    box-shadow: 0 22px 60px rgba(0, 0, 0, 0.42);
+  }
+  h1 {
+    font-size: 32px; font-weight: 800; letter-spacing: -0.025em;
+    line-height: 1.18; margin-bottom: 14px; color: #FFF8EE;
+  }
+  h2 {
+    font-size: 20px; font-weight: 700; margin: 28px 0 10px;
+    color: #F6CFA0; letter-spacing: -0.01em;
+  }
+  h3 {
+    font-size: 16px; font-weight: 700; margin: 18px 0 6px; color: #FBE4C3;
+  }
+  p { color: rgba(246, 239, 230, 0.86); margin-bottom: 12px; font-size: 15.5px; }
+  ul, ol { padding-left: 22px; margin: 8px 0 14px; color: rgba(246, 239, 230, 0.86); font-size: 15px; }
+  li { margin-bottom: 7px; }
+  a { color: #F2B25C; text-decoration: underline; text-underline-offset: 3px; }
+  a:hover { color: #FFD28E; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 13.5px; padding: 2px 6px; border-radius: 6px;
+    background: rgba(255, 240, 215, 0.08); color: #FAD8A8;
+  }
+  hr {
+    border: 0; height: 1px; margin: 22px 0;
+    background: rgba(236, 179, 101, 0.18);
+  }
+  blockquote {
+    margin: 14px 0; padding: 14px 18px; border-radius: 12px;
+    background: rgba(232, 155, 60, 0.10);
+    border-left: 3px solid #E89B3C;
+  }
+  blockquote p:last-child { margin-bottom: 0; }
+  .table-wrap { overflow-x: auto; margin: 14px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td {
+    text-align: left; padding: 10px 12px; vertical-align: top;
+    border-bottom: 1px solid rgba(236, 179, 101, 0.16);
+  }
+  th { color: #F9DFB5; font-weight: 700; background: rgba(232, 155, 60, 0.08); }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 14px; margin-top: 20px;
+  }
+  .tile {
+    display: block; text-decoration: none; padding: 20px; border-radius: 16px;
+    background: rgba(255, 245, 232, 0.05);
+    border: 1px solid rgba(236, 179, 101, 0.22);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .tile:hover { border-color: #E89B3C; transform: translateY(-1px); }
+  .tile h3 { margin: 0 0 6px; color: #FFF8EE; }
+  .tile p { margin: 0; font-size: 14px; color: #D7C6B3; }
+  footer {
+    margin-top: 32px; text-align: center; color: #B9A38D; font-size: 13px;
+  }
+  footer a { color: #F2B25C; text-decoration: none; }
+  @media (max-width: 600px) {
+    .card { padding: 22px; }
+    h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="https://mikehoncho32.github.io/bourbonapp-legal/"><span class="dot"></span>BourbonApp</a>
+      <div class="links"><a href="https://mikehoncho32.github.io/bourbonapp-legal/" class="active">Overview</a><a href="https://mikehoncho32.github.io/bourbonapp-legal/privacy/">Privacy</a><a href="https://mikehoncho32.github.io/bourbonapp-legal/terms/">Terms</a><a href="https://mikehoncho32.github.io/bourbonapp-legal/support/">Support &amp; Safety</a></div>
+    </nav>
+    <article class="card">
+      
+      <h1>BourbonApp Legal &amp; Support</h1>
+      <p>BourbonApp is a whiskey collection catalog, tasting journal, and adult enthusiast community (21+ in the United States). Use the links below for our Privacy Policy, Terms of Service, moderation standards, and support contact.</p>
+      <div class="grid">
+        <a class="tile" href="https://mikehoncho32.github.io/bourbonapp-legal/privacy/">
+          <h3>Privacy Policy</h3>
+          <p>What we collect, zero ads or cross-app tracking, approximate Near You matching, and instant in-app account deletion.</p>
+        </a>
+        <a class="tile" href="https://mikehoncho32.github.io/bourbonapp-legal/terms/">
+          <h3>Terms of Service</h3>
+          <p>21+ eligibility, zero-tolerance community standards, own-photo rules, and informational catalog disclaimers.</p>
+        </a>
+        <a class="tile" href="https://mikehoncho32.github.io/bourbonapp-legal/support/">
+          <h3>Support &amp; Safety</h3>
+          <p>Contact channels, 24-hour moderation SLA, Take It Down 48-hour removal process, DMCA notices, and account FAQ.</p>
+        </a>
+      </div>
+      <hr>
+      <p><strong>Support &amp; Safety Contact:</strong> <a href="mailto:support@marksagents.tech">support@marksagents.tech</a> &middot; Operator: Mark Rivera Goersch</p>
+    
+    </article>
+    <footer>
+      BourbonApp &middot; 21+ Adults Only &middot; Enjoy Responsibly &middot;
+      <a href="https://mikehoncho32.github.io/bourbonapp-legal/privacy/">Privacy Policy</a> &middot;
+      <a href="https://mikehoncho32.github.io/bourbonapp-legal/terms/">Terms of Service</a> &middot;
+      <a href="https://mikehoncho32.github.io/bourbonapp-legal/support/">Support &amp; Safety</a>
+    </footer>
+  </div>
+</body>
+</html>
